@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / workspace state
+.obsidian/workspace*
+.obsidian/workspaces.json
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Agent working/transient state (uncomment if your agent writes transient files)
+# .claude/
+# .cursor/
+# .aider*
